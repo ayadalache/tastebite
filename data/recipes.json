@@ -1,0 +1,377 @@
+[
+    {
+        "name": "Algerian Salad",
+        "ingredients": [
+            "Tomatoes",
+            "Cucumbers",
+            "Peppers",
+            "Onions",
+            "Black Olives",
+            "Olive Oil",
+            "Lemon"
+        ],
+        "menu": "Vegetarian",
+        "dietary": "Appetizer",
+        "instructions": "Cut the vegetables into small cubes, add olives, and season with olive oil and lemon.",
+        "favorite": false
+    },
+    {
+        "name": "Apple Pie",
+        "ingredients": [
+            "Apples",
+            "Sugar",
+            "Butter",
+            "Cinnamon",
+            "Flour",
+            "Pie Crust"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Prepare the filling with sliced apples, sugar, cinnamon, and butter. Place in a pie crust, top with another crust, and bake until golden brown.",
+        "favorite": false
+    },
+    {
+        "name": "Baklava",
+        "ingredients": [
+            "Phyllo Dough",
+            "Almonds",
+            "Sugar",
+            "Butter",
+            "Honey"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegan",
+        "instructions": "Layer phyllo dough and almond filling. Cut into diamonds, bake in the oven, and soak in honey.",
+        "favorite": false
+    },
+    {
+        "name": "Banana Pudding",
+        "ingredients": [
+            "Bananas",
+            "Vanilla Pudding",
+            "Milk",
+            "Vanilla Wafers",
+            "Whipped Cream"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Layer sliced bananas, vanilla pudding, and vanilla wafers in a dish. Top with whipped cream and chill before serving.",
+        "favorite": false
+    },
+    {
+        "name": "Borek",
+        "ingredients": [
+            "Phyllo Dough",
+            "Ground Meat",
+            "Onions",
+            "Eggs",
+            "Cheese",
+            "Spices"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Meat",
+        "instructions": "Prepare a filling with meat and spices. Roll in phyllo dough and fry.",
+        "favorite": false
+    },
+    {
+        "name": "Brownies",
+        "ingredients": [
+            "Cocoa Powder",
+            "Sugar",
+            "Butter",
+            "Eggs",
+            "Flour",
+            "Vanilla Extract",
+            "Salt"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Melt butter and mix with cocoa powder and sugar. Add eggs, vanilla, and flour. Pour into a greased pan and bake until set but fudgy.",
+        "favorite": false
+    },
+    {
+        "name": "Buffalo Wings",
+        "ingredients": [
+            "Chicken Wings",
+            "Hot Sauce",
+            "Butter",
+            "Garlic Powder",
+            "Celery",
+            "Blue Cheese Dressing"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Non-Vegan",
+        "instructions": "Fry chicken wings until crispy. Toss in a mixture of melted butter, hot sauce, and garlic powder. Serve with celery and blue cheese dressing.",
+        "favorite": false
+    },
+    {
+        "name": "Caesar Salad",
+        "ingredients": [
+            "Romaine Lettuce",
+            "Parmesan Cheese",
+            "Croutons",
+            "Caesar Dressing",
+            "Lemon Juice",
+            "Garlic"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Vegetarian",
+        "instructions": "Toss romaine lettuce with Caesar dressing, top with croutons and Parmesan cheese. Serve chilled.",
+        "favorite": false
+    },
+    {
+        "name": "Chocolate Chip Cookies",
+        "ingredients": [
+            "Flour",
+            "Sugar",
+            "Brown Sugar",
+            "Butter",
+            "Eggs",
+            "Vanilla Extract",
+            "Chocolate Chips",
+            "Baking Soda",
+            "Salt"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Cream together butter and sugars, add eggs and vanilla. Mix dry ingredients separately, combine with wet ingredients, then fold in chocolate chips. Scoop dough onto a baking sheet and bake until golden.",
+        "favorite": false
+    },
+    {
+        "name": "Chorba Frik",
+        "ingredients": [
+            "Lamb",
+            "Frik (Cracked Wheat)",
+            "Chickpeas",
+            "Tomatoes",
+            "Spices"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Meat",
+        "instructions": "Prepare a tomato sauce with lamb and spices. Add frik and simmer until cooked.",
+        "favorite": false
+    },
+    {
+        "name": "Classic Cheeseburger",
+        "ingredients": [
+            "Ground Beef",
+            "Cheese",
+            "Lettuce",
+            "Tomato",
+            "Onions",
+            "Buns",
+            "Condiments"
+        ],
+        "menu": "Main Course",
+        "dietary": "Non-Vegan",
+        "instructions": "Grill the beef patty and toast the buns. Assemble with lettuce, tomato, onions, cheese, and condiments.",
+        "favorite": false
+    },
+    {
+        "name": "Classic Cheesecake",
+        "ingredients": [
+            "Cream Cheese",
+            "Sugar",
+            "Eggs",
+            "Vanilla Extract",
+            "Graham Crackers",
+            "Butter"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Mix crushed graham crackers with melted butter and press into a pan for the crust. Beat cream cheese, sugar, eggs, and vanilla until smooth. Pour onto the crust and bake until set. Chill before serving.",
+        "favorite": false
+    },
+    {
+        "name": "Couscous",
+        "ingredients": [
+            "Semolina",
+            "Lamb Meat",
+            "Chickpeas",
+            "Carrots",
+            "Zucchini",
+            "Turnips",
+            "Spices"
+        ],
+        "menu": "Main",
+        "dietary": "Meat",
+        "instructions": "Cook the semolina. Prepare a stew with vegetables, meat, and chickpeas. Serve together.",
+        "favorite": false
+    },
+    {
+        "name": "Dolma",
+        "ingredients": [
+            "Ground Meat",
+            "Zucchini",
+            "Potatoes",
+            "Onions",
+            "Spices"
+        ],
+        "menu": "Main",
+        "dietary": "Meat",
+        "instructions": "Stuff the vegetables with ground meat. Cook in a spiced white sauce.",
+        "favorite": false
+    },
+    {
+        "name": "Harira",
+        "ingredients": [
+            "Tomatoes",
+            "Lentils",
+            "Chickpeas",
+            "Lamb",
+            "Vermicelli",
+            "Spices"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Meat",
+        "instructions": "Cook vegetables with meat and spices. Add lentils and vermicelli. Simmer.",
+        "favorite": false
+    },
+    {
+        "name": "Key Lime Pie",
+        "ingredients": [
+            "Key Lime Juice",
+            "Condensed Milk",
+            "Egg Yolks",
+            "Graham Crackers",
+            "Butter",
+            "Whipped Cream"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Mix key lime juice, condensed milk, and egg yolks. Pour into a graham cracker crust. Bake until set and chill before serving. Top with whipped cream.",
+        "favorite": false
+    },
+    {
+        "name": "Mac and Cheese",
+        "ingredients": [
+            "Macaroni",
+            "Cheddar Cheese",
+            "Milk",
+            "Butter",
+            "Flour",
+            "Salt"
+        ],
+        "menu": "Main Course",
+        "dietary": "Vegetarian",
+        "instructions": "Cook macaroni. Prepare a cheese sauce with butter, flour, milk, and cheese. Mix with macaroni and bake if desired.",
+        "favorite": false
+    },
+    {
+        "name": "Makrout",
+        "ingredients": [
+            "Semolina",
+            "Dates",
+            "Butter",
+            "Honey",
+            "Orange Blossom Water"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegan",
+        "instructions": "Make a dough with semolina and butter. Fill with date paste, shape into diamonds, fry, and dip in honey.",
+        "favorite": false
+    },
+    {
+        "name": "Mechouia Salad",
+        "ingredients": [
+            "Peppers",
+            "Tomatoes",
+            "Garlic",
+            "Olive Oil",
+            "Spices"
+        ],
+        "menu": "Appetizer",
+        "dietary": "Vegetarian",
+        "instructions": "Grill the peppers and tomatoes. Peel, season, and serve cold.",
+        "favorite": false
+    },
+    {
+        "name": "Merguez",
+        "ingredients": [
+            "Ground Meat",
+            "Spices",
+            "Garlic"
+        ],
+        "menu": "Meat",
+        "dietary": "Main",
+        "instructions": "Mix meat with spices and garlic. Form sausages and grill.",
+        "favorite": false
+    },
+    {
+        "name": "Pecan Pie",
+        "ingredients": [
+            "Pecans",
+            "Corn Syrup",
+            "Sugar",
+            "Butter",
+            "Eggs",
+            "Pie Crust"
+        ],
+        "menu": "Dessert",
+        "dietary": "Vegetarian",
+        "instructions": "Mix sugar, corn syrup, eggs, and butter. Pour over pecans in a pie crust and bake until set.",
+        "favorite": false
+    },
+    {
+        "name": "Rechta",
+        "ingredients": [
+            "Rechta (Noodles)",
+            "Chicken Meat",
+            "Chickpeas",
+            "Turnips",
+            "Spices",
+            "Cinnamon"
+        ],
+        "menu": "Main",
+        "dietary": "Meat",
+        "instructions": "Steam the rechta. Prepare a white sauce with chicken and vegetables. Serve hot.",
+        "favorite": false
+    },
+    {
+        "name": "Shakshuka",
+        "ingredients": [
+            "Peppers",
+            "Tomatoes",
+            "Onions",
+            "Garlic",
+            "Eggs",
+            "Olive Oil",
+            "Spices"
+        ],
+        "menu": "Main",
+        "dietary": "Vegetarian",
+        "instructions": "Saute onions, garlic, and peppers in olive oil. Add tomatoes and spices. Crack eggs on top and let cook.",
+        "favorite": false
+    },
+    {
+        "name": "Spaghetti Bolognese",
+        "ingredients": [
+            "Spaghetti",
+            "Ground Meat",
+            "Tomatoes",
+            "Onion",
+            "Garlic"
+        ],
+        "menu": "Main",
+        "dietary": "Meat",
+        "instructions": "Saute the onion, add the meat, then the tomatoes. Cook the spaghetti.",
+        "favorite": false
+    },
+    {
+        "name": "Tajine Zitoun",
+        "ingredients": [
+            "Chicken",
+            "Olives",
+            "Carrots",
+            "Potatoes",
+            "Lemon",
+            "Onions",
+            "Garlic",
+            "Spices"
+        ],
+        "menu": "Main",
+        "dietary": "Meat",
+        "instructions": "Saute the chicken with onions and spices. Add vegetables and olives. Simmer with lemon.",
+        "favorite": false
+    }
+]
